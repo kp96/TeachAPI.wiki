@@ -1,6 +1,6 @@
 Welcome to the TeachAPI wiki!
 
-# Resources to learn about making REST api
+## Resources to learn about making REST api
 
 **HTTP Request and Response**
 
